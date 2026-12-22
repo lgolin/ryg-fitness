@@ -15,7 +15,7 @@ Edit `next-course.js` and nothing else: fill in the dates, prices and class time
 | Text, testimonials, questions, contact details | `index.html` |
 | Questions, as Google reads them | the `FAQPage` block at the top of `index.html` |
 | Colours, type and layout | `style.css` |
-| Photos | `images/`; a comment in the Classes section of `index.html` shows how to replace a drawing with a photo |
+| Photos | `images/`; a comment in the Classes section of `index.html` shows how to add a photo to a class |
 
 ## Brand
 

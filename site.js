@@ -41,6 +41,10 @@
         + (off.length ? ` No classes in the week of ${off.map(words).join(' or ')}.` : '');
     byId('course-button').textContent = started ? 'Ask about a place' : 'Hold my place';
     byId('course-button').href = 'https://wa.me/353867780990?text=' + encodeURIComponent("Hi Janet, I'd like to ask about a place on the course.");
+    if (/^https:\/\//.test(c.bookingLink || '')) {
+      byId('course-button').textContent = 'Book your place';
+      byId('course-button').href = c.bookingLink;
+    }
     byId('times-note').hidden = true;
 
     const prices = c.prices.filter((p) => p.course || p.single);

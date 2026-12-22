@@ -14,6 +14,8 @@ const NEXT_COURSE = {
   lastClass: '',       // example: '2027-02-25'
   weeksOff: [],        // the Monday of each week with no classes, example: ['2027-02-01']
 
+  bookingLink: '',     // address of the online booking page, when there is one; empty means book on WhatsApp
+
   prices: [
     { name: 'Pilates', course: '', single: '' },                       // example: course: '€66', single: '€12'
     { name: 'Total Body Circuits', course: '', single: '' },

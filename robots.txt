@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.ryg.ie/sitemap.xml
+Sitemap: https://rygfitness.ie/sitemap.xml

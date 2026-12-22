@@ -1,6 +1,6 @@
 # RYG Fitness — Website
 
-A personal project built for **RYG Fitness** — Janet Slye's women-only fitness studio in Tralee, Co. Ciarraí. Live at [ryg.ie](https://ryg.ie).
+A personal project built for **RYG Fitness** — Janet Slye's women-only fitness studio in Tralee, Co. Ciarraí. Live at [rygfitness.ie](https://rygfitness.ie).
 
 > Friendly fitness classes for women, in the heart of Tralee.
 

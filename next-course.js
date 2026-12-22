@@ -24,6 +24,7 @@ const NEXT_COURSE = {
 
   classes: [
     { name: 'Evening Pilates', day: 'Monday', time: '6:15 to 7:00 pm' },
+    { name: 'Pilates & Strength', day: 'Wednesday', time: '6:15 to 7:00 pm' },
     { name: 'Total Body Circuits', day: 'Monday and Wednesday', time: '7:15 to 8:00 pm' },
     { name: 'Morning Pilates', day: 'Thursday', time: '9:30 to 10:15 am' },
     { name: 'Mature Movers', day: 'Thursday', time: '10:30 to 11:15 am' },

@@ -27,19 +27,27 @@
   const now = new Date();
   const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
 
-  if (c.published && first && last && first <= last && today <= last) {
+  const holidays = c.bankHolidays.map((h) => ({ day: parse(h.day), makeUp: parse(h.makeUp) })).filter((h) => h.day);
+  // A make-up class can fall after the normal last class.
+  const end = holidays.reduce((d, h) => (h.makeUp > d ? h.makeUp : d), last);
+
+  if (c.published && first && last && first <= last && today <= end) {
     const off = c.weeksOff.map(parse).filter(Boolean);
     // Rounded, because the clocks change in some courses.
     const span = Math.round((monday(last) - monday(first)) / 6048e5) + 1;
     const weeks = span - off.length;
     const started = today >= first;
-    const holidays = c.bankHolidays.map(parse).filter((d) => d && d >= today);
-    const holidayText = holidays.length ? ` No classes on ${holidays.map(words).join(' or ')} (bank holiday).` : '';
+    const holidayText = holidays.map(({ day, makeUp }) => {
+      const finish = makeUp && makeUp >= today
+        ? `he ${day.toLocaleDateString('en-IE', { weekday: 'long' })} classes finish on ${words(makeUp)}.` : '';
+      if (day < today) return finish && ` T${finish}`;
+      return ` No classes on ${words(day)} (bank holiday)${finish ? `, so t${finish}` : '.'}`;
+    }).join('');
 
-    byId('course-title').textContent = started ? `This course runs until ${words(last)}` : `Next course starts ${words(first)}`;
+    byId('course-title').textContent = started ? `This course runs until ${words(end)}` : `Next course starts ${words(first)}`;
     byId('course-text').textContent = started
       ? `Classes are under way.${holidayText} Send Janet a message to ask about a place, or to hear about the next course.`
-      : `${weeks} ${weeks === 1 ? 'week' : 'weeks'}, with the last class on ${words(last)}.`
+      : `${weeks} ${weeks === 1 ? 'week' : 'weeks'}, finishing on ${words(last)}.`
         + (off.length ? ` No classes in the week of ${off.map(words).join(' or ')}.` : '')
         + holidayText
         + ' Spots go quickly once a term opens, so message Janet to hold yours.';

@@ -109,7 +109,7 @@ details p { padding: 0 40px 22px 0; }
 .facts dd { margin: 0; overflow-wrap: anywhere; }
 
 footer.band { background: var(--deep); color: #fff; padding-bottom: 32px; }
-.foot { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 48px 56px; }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px 56px; }
 .foot .stack { gap: 22px; }
 .foot p { max-width: 320px; font-size: 20px; line-height: 1.45; }
 .foot nav { display: flex; flex-direction: column; align-items: flex-start; gap: 0; }
@@ -121,11 +121,7 @@ footer.band { background: var(--deep); color: #fff; padding-bottom: 32px; }
 .small { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 32px; margin-top: 56px; padding-top: 24px; border-top: 1px solid #2A6266; font-size: 15px; color: #C4DAD6; }
 
 @media (max-width: 960px) { .cards article:nth-child(3) { grid-column: 1 / -1; min-height: 0; } }
-@media (max-width: 860px) {
-  .intro { grid-template-columns: minmax(0, 1fr); }
-  .foot { grid-template-columns: 1fr 1fr; gap: 40px 24px; }
-  .foot .stack { grid-column: 1 / -1; }
-}
+@media (max-width: 860px) { .intro { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 760px) {
   #class-times li { grid-template-columns: minmax(0, 1fr) auto; }
   #class-times h3 { grid-column: 1 / -1; }

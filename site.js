@@ -39,7 +39,7 @@
       ? 'Classes are under way. Send Janet a message to ask about a place, or to hear about the next course.'
       : `${weeks} ${weeks === 1 ? 'week' : 'weeks'}, with the last class on ${words(last)}.`
         + (off.length ? ` No classes in the week of ${off.map(words).join(' or ')}.` : '')
-        + ' Spots go quickly once a term opens — message Janet to hold yours.';
+        + ' Spots go quickly once a term opens, so message Janet to hold yours.';
     byId('course-button').textContent = started ? 'Ask about a place' : 'Hold my spot';
     byId('course-button').href = 'https://wa.me/353867780990?text=' + encodeURIComponent("Hi Janet, I'd like to ask about a place on the course.");
     if (/^https:\/\//.test(c.bookingLink || '')) {

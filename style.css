@@ -54,7 +54,7 @@ nav a:hover { text-decoration: underline; }
 .intro { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: end; gap: 24px 64px; padding: clamp(24px, 3vw, 40px) 0 clamp(28px, 3.4vw, 44px); }
 .stack { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; }
 .arches { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(10px, 1.8vw, 24px); }
-.arches a { display: block; text-align: center; text-decoration: none; font-weight: 800; font-size: clamp(16px, 2.5vw, 32px); line-height: 1.15; letter-spacing: -.025em; }
+.arches a { display: block; text-align: center; text-decoration: none; font-size: clamp(16px, 2.2vw, 28px); line-height: 1.2; letter-spacing: -.01em; }
 .arches a:hover { text-decoration: underline; }
 .arches img { display: block; width: 100%; height: auto; aspect-ratio: 10 / 9; object-fit: cover; border-radius: 50vw 50vw 0 0; margin-bottom: 12px; }
 .ripple { position: absolute; width: 700px; height: 700px; fill: none; stroke: #9FC9BF; stroke-width: 1.5; }
@@ -93,10 +93,11 @@ footer .ripple { right: -120px; top: -160px; width: 760px; height: 760px; stroke
 .text { display: flex; flex-direction: column; gap: 20px; font-size: 20px; }
 .text ul { font-size: 17px; padding-top: 20px; border-top: 1px solid var(--line); }
 
-.quotes { columns: 3 280px; column-gap: 48px; margin-top: 40px; }
-figure { margin: 0 0 40px; break-inside: avoid; display: flex; flex-direction: column; gap: 14px; }
-blockquote { margin: 0; font-size: 19px; line-height: 1.5; letter-spacing: -.01em; }
+.quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px; margin-top: 36px; }
+figure { margin: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 28px; padding: 30px; border-radius: 12px; background: #fff; }
+blockquote { margin: 0; font-size: 21px; line-height: 1.45; letter-spacing: -.01em; }
 figcaption { font-size: 16px; }
+figcaption strong { font-weight: 600; }
 
 details { border-top: 1px solid #C5D9D5; }
 details:last-of-type { border-bottom: 1px solid #C5D9D5; }

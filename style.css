@@ -67,21 +67,16 @@ footer .ripple { right: -120px; top: -160px; width: 760px; height: 760px; stroke
 .also { margin-top: 64px; padding-top: 36px; border-top: 1px solid #C5D9D5; }
 .also h3 { margin-bottom: 10px; }
 
-.strip { background: var(--lemon); padding: 20px max(5vw, 20px); }
-.strip .in { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 40px; }
-.strip h2 { font-weight: 800; font-size: clamp(32px, 4.6vw, 58px); }
-.strip p { font-weight: 700; font-size: clamp(23px, 3vw, 38px); line-height: 1.15; letter-spacing: -.02em; }
-#next-course .band { padding-top: clamp(20px, 3vw, 36px); }
+.course { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px 48px; margin: 32px 0 20px; padding: 26px 30px; border-radius: 12px; background: var(--lemon); }
+.course > div { flex: 1 1 380px; }
+.course h3 { margin-bottom: 6px; }
 #class-times li { display: grid; grid-template-columns: 1.3fr 1fr 1fr; align-items: baseline; gap: 2px 24px; padding: 18px 0; border-bottom: 2px solid var(--line); font-weight: 700; font-size: clamp(20px, 2.1vw, 26px); line-height: 1.25; letter-spacing: -.02em; }
 #class-times h3 { font-weight: 800; font-size: clamp(24px, 2.5vw, 31px); letter-spacing: -.03em; }
 #class-times span:last-child { text-align: right; white-space: nowrap; }
 #times-note { margin-top: 18px; font-size: 16px; }
 #prices { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 16px; padding-top: 36px; }
-#prices li { display: flex; flex-direction: column; justify-content: space-between; gap: 8px; background: var(--glass); border-radius: 12px; padding: 22px 24px; font-weight: 600; font-size: 22px; line-height: 1.35; }
+#prices li { display: flex; flex-direction: column; justify-content: space-between; gap: 8px; background: #fff; border-radius: 12px; padding: 22px 24px; font-weight: 600; font-size: 22px; line-height: 1.35; }
 #prices h3 { font-weight: 800; }
-.course-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px 48px; padding-top: 36px; }
-.course-foot .lead { flex: 1 1 380px; max-width: 620px; }
-
 #janet .two { align-items: center; }
 #janet img { display: block; width: 100%; max-width: 420px; height: auto; border-radius: 210px 210px 12px 12px; margin: 0 auto; }
 .text { display: flex; flex-direction: column; gap: 20px; font-size: 20px; }

@@ -10,8 +10,6 @@
 const NEXT_COURSE = {
   published: true,
 
-  headline: 'Kick Start the New Year!',   // the big line at the top of the page until the last class; empty means the usual one
-
   firstClass: '2027-01-11',
   lastClass: '2027-02-11',
   weeksOff: [],        // the Monday of each week with no classes, example: ['2027-02-01']

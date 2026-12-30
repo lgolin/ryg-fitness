@@ -6,7 +6,7 @@ Plain HTML, CSS and a little JavaScript, with no build step. Every push to `main
 
 ## When a new course opens
 
-Edit `next-course.js` and nothing else: fill in the headline, dates, prices and class times, then set `published` to `true`. The site works out the number of weeks, changes its wording once the course starts, and goes back to "Next dates coming soon" after the last class.
+Edit `next-course.js` and nothing else: fill in the dates, prices and class times, then set `published` to `true`. The site works out the number of weeks, changes its wording once the course starts, and goes back to "Next dates coming soon" after the last class.
 
 ## Other changes
 

@@ -1,6 +1,6 @@
 # RYG Fitness website
 
-The site for **RYG Fitness**, Janet Slye's fitness classes in Tralee, Co. Kerry. Live at [rygfitness.ie](https://rygfitness.ie).
+The site for **RYG Fitness**, Janet Slye's fitness classes for women in Tralee, Co. Kerry. Live at [rygfitness.ie](https://rygfitness.ie).
 
 Plain HTML, CSS and a little JavaScript, with no build step. Every push to `main` publishes the site through GitHub Pages (`.github/workflows/pages.yml`). The domain is set in `CNAME`.
 

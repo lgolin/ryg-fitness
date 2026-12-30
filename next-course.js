@@ -12,7 +12,8 @@ const NEXT_COURSE = {
 
   firstClass: '2027-01-11',
   lastClass: '2027-02-11',
-  weeksOff: [],        // the Monday of each week with no classes, example: ['2027-02-01']
+  weeksOff: [],        // the Monday of each week with no classes, example: ['2027-02-15']
+  bankHolidays: ['2027-02-01'],  // single days with no classes; the rest of that week runs as normal
 
   bookingLink: '',     // address of the online booking page, when there is one; empty means book on WhatsApp
 

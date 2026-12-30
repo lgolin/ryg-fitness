@@ -33,12 +33,15 @@
     const span = Math.round((monday(last) - monday(first)) / 6048e5) + 1;
     const weeks = span - off.length;
     const started = today >= first;
+    const holidays = c.bankHolidays.map(parse).filter((d) => d && d >= today);
+    const holidayText = holidays.length ? ` No classes on ${holidays.map(words).join(' or ')} (bank holiday).` : '';
 
     byId('course-title').textContent = started ? `This course runs until ${words(last)}` : `Next course starts ${words(first)}`;
     byId('course-text').textContent = started
-      ? 'Classes are under way. Send Janet a message to ask about a place, or to hear about the next course.'
+      ? `Classes are under way.${holidayText} Send Janet a message to ask about a place, or to hear about the next course.`
       : `${weeks} ${weeks === 1 ? 'week' : 'weeks'}, with the last class on ${words(last)}.`
         + (off.length ? ` No classes in the week of ${off.map(words).join(' or ')}.` : '')
+        + holidayText
         + ' Spots go quickly once a term opens, so message Janet to hold yours.';
     byId('course-button').textContent = started ? 'Ask about a place' : 'Hold my spot';
     byId('course-button').href = 'https://wa.me/353867780990?text=' + encodeURIComponent("Hi Janet, I'd like to ask about a place on the course.");

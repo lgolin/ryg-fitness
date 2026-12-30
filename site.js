@@ -34,10 +34,13 @@
     const weeks = span - off.length;
     const started = today >= first;
 
-    byId('course-title').textContent = started ? `This course runs until ${words(last)}` : `Next course starts ${words(first)}`;
+    byId('course-title').textContent = started ? `This course runs until ${words(last)}` : `Starts ${words(first)}`;
+    if (c.headline) byId('headline').textContent = c.headline;
+    byId('course-weeks').textContent = `${weeks}-week course`;
+    byId('course-weeks').hidden = false;
     byId('course-text').textContent = started
       ? 'Classes are under way. Send Janet a message to ask about a place, or to hear about the next course.'
-      : `${weeks} ${weeks === 1 ? 'week' : 'weeks'}, with the last class on ${words(last)}.`
+      : `The last class is on ${words(last)}.`
         + (off.length ? ` No classes in the week of ${off.map(words).join(' or ')}.` : '');
     byId('course-button').textContent = started ? 'Ask about a place' : 'Hold my place';
     byId('course-button').href = 'https://wa.me/353867780990?text=' + encodeURIComponent("Hi Janet, I'd like to ask about a place on the course.");
@@ -51,13 +54,11 @@
     byId('prices').hidden = prices.length === 0;
     byId('prices').replaceChildren(...prices.map((p) => {
       const li = document.createElement('li');
-      const name = document.createElement('span');
-      const price = document.createElement('strong');
+      const name = document.createElement('h3');
+      const price = document.createElement('p');
       name.textContent = p.name;
-      price.textContent = p.course || p.single;
+      price.append(p.course ? `${p.course} course` : '', p.course && p.single ? document.createElement('br') : '', p.single ? `${p.single} per class` : '');
       li.append(name, price);
-      const text = p.course ? (p.single ? `full course, or ${p.single} per class` : 'full course') : 'per class';
-      li.append(Object.assign(document.createElement('span'), { textContent: text }));
       return li;
     }));
   }

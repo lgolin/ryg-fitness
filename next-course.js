@@ -8,18 +8,20 @@
 // to "Next dates coming soon" on its own.
 
 const NEXT_COURSE = {
-  published: false,
+  published: true,
 
-  firstClass: '',      // example: '2027-01-11'
-  lastClass: '',       // example: '2027-02-25'
+  headline: 'Kick Start the New Year!',   // the big line at the top of the page until the last class; empty means the usual one
+
+  firstClass: '2027-01-11',
+  lastClass: '2027-02-11',
   weeksOff: [],        // the Monday of each week with no classes, example: ['2027-02-01']
 
   bookingLink: '',     // address of the online booking page, when there is one; empty means book on WhatsApp
 
   prices: [
-    { name: 'Pilates', course: '', single: '' },                       // example: course: '€66', single: '€12'
-    { name: 'Total Body Circuits', course: '', single: '' },
-    { name: 'Mature Movers', course: '', single: '' },
+    { name: 'Pilates', course: '€55', single: '€12' },
+    { name: 'Pilates & Strength', course: '€60', single: '€13' },
+    { name: 'Circuits & Mature Movers', course: '€50', single: '€11' },
   ],
 
   classes: [
